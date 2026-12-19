@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Segredos e credenciais — nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+cookies*.json
+*cookies*.json
+storage-state*.json
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs e temporários
+*.log
+tmp/
